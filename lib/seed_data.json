@@ -1,0 +1,81 @@
+{
+  "food_items": {
+    "dish_1": {
+      "id": "dish_1",
+      "name": "Double Smokehouse Smash Burger",
+      "description": "Two smashed Angus beef patties, aged cheddar, caramelized onion relish, and signature smoky DishDash sauce on a brioche bun.",
+      "price": 11.99,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop&q=80",
+      "category": "Burgers",
+      "rating": 4.9,
+      "deliveryTimeMinutes": 20,
+      "isPopular": true
+    },
+    "dish_2": {
+      "id": "dish_2",
+      "name": "Artisan Truffle Mushroom Pizza",
+      "description": "Wood-fired crust topped with sautéed wild mushrooms, white truffle oil, fior di latte mozzarella, and fresh thyme.",
+      "price": 15.49,
+      "imageUrl": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=80",
+      "category": "Pizza",
+      "rating": 4.8,
+      "deliveryTimeMinutes": 25,
+      "isPopular": true
+    },
+    "dish_3": {
+      "id": "dish_3",
+      "name": "Creamy Garlic Parmesan Penne",
+      "description": "Al dente penne pasta tossed in rich garlic parmesan cream with sun-dried tomatoes, spinach, and grilled chicken breast.",
+      "price": 13.99,
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3d5d6281691?w=800&auto=format&fit=crop&q=80",
+      "category": "Pasta",
+      "rating": 4.7,
+      "deliveryTimeMinutes": 22,
+      "isPopular": false
+    },
+    "dish_4": {
+      "id": "dish_4",
+      "name": "Nashville Crispy Hot Tender Basket",
+      "description": "Buttermilk fried chicken strips glazed with spicy cayenne chili oil, served with dill pickles and buttermilk ranch.",
+      "price": 12.5,
+      "imageUrl": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&auto=format&fit=crop&q=80",
+      "category": "Chicken",
+      "rating": 4.9,
+      "deliveryTimeMinutes": 18,
+      "isPopular": true
+    },
+    "dish_5": {
+      "id": "dish_5",
+      "name": "Mediterranean Grilled Chicken Bowl",
+      "description": "Herbed quinoa, crisp romaine, kalamata olives, cherry tomatoes, creamy feta cheese, and cucumber tzatziki vinaigrette.",
+      "price": 10.99,
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=80",
+      "category": "Salads",
+      "rating": 4.6,
+      "deliveryTimeMinutes": 15,
+      "isPopular": false
+    },
+    "dish_6": {
+      "id": "dish_6",
+      "name": "Molten Belgian Chocolate Fudge Cake",
+      "description": "Warm chocolate lava cake with molten center, dark chocolate ganache drizzle, and roasted almond flakes.",
+      "price": 7.99,
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&auto=format&fit=crop&q=80",
+      "category": "Desserts",
+      "rating": 4.9,
+      "deliveryTimeMinutes": 15,
+      "isPopular": true
+    },
+    "dish_7": {
+      "id": "dish_7",
+      "name": "Fresh Mango Passionfruit Refresher",
+      "description": "Crushed ripe mango, wild passionfruit pulp, sparkling soda, and fresh mint leaves over crushed ice.",
+      "price": 5.49,
+      "imageUrl": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&auto=format&fit=crop&q=80",
+      "category": "Drinks",
+      "rating": 4.8,
+      "deliveryTimeMinutes": 10,
+      "isPopular": false
+    }
+  }
+}
